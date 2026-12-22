@@ -152,6 +152,8 @@ A few touch-typing tutorials anyone can (_should_) do a few minutes per day. The
   + English/US, focuses on **typing code specifically** with emphasis not only on letters but also special characters
 + TypingTest.one: [https://typingtest.one/lessons/](https://typingtest.one/lessons/)
   + English (US), with lessons and typing tests in Arabic, French, Spanish, German and Hindi; no sign-up, includes code-snippet lessons (JavaScript, Python, SQL, terminal)
++ hubnx Typing: [https://typing.hubnx.com/](https://typing.hubnx.com/)
+  + QWERTY (US, UK and Spanish), QWERTZ, [AZERTY](https://en.wikipedia.org/wiki/AZERTY), Dvorak, Colemak and Colemak-DH; shows which finger presses the next key and names the right finger when you miss; no sign-up
 
 You can connect your touch-typing practice with learning to code, by using the code samples in your learning resources to practice your typing. Learning to touch-type accurately is therefore important for creating the proper muscle-memory for the code (Markdown, HTML, CSS, Javascript, etc) that you are learning. Here are resources that explain the importance of typing out code by hand:
 
